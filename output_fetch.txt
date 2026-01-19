@@ -1,0 +1,8 @@
+await fetch("http://127.0.0.1:16601/api/proxy/update", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json;charset=UTF-8"
+  },
+  "body": "{\"RuleName\":\"test-rule\",\"ProxyList\":[{\"Domains\":[\"example.com\"],\"WebServiceType\":\"redirect\",\"Locations\":[\"https://example.com:44\"]}]}",
+  "method": "POST"
+});
