@@ -1,5 +1,31 @@
 # Lucky HTTP Redirect Rewriter
 
+<!-- starswhere-docs-overview -->
+
+## 项目概览
+
+**定位**：一个 Python 批处理工具，用于重写或整理 Lucky 重定向配置文本。
+
+**核心功能**：
+- 读取输入文本并批量改写规则
+- 输出 fetch/重定向相关结果
+- 单文件脚本易于按规则调整
+- 适合配置迁移和批量修正
+
+**技术栈**：Python 标准库；建议通过 uv 运行。
+
+**目录与模块**：`lucky_redirect_rewriter.py` 是处理入口；`input.txt` 和 `output_fetch.txt` 是样例输入输出。
+
+**使用方式**：将待处理内容放入 `input.txt`，使用 `uv run lucky_redirect_rewriter.py` 生成结果。
+
+**配置说明**：转换规则在脚本中定义，输入输出文件名可按需要调整。
+
+**适用场景**：适合 Lucky 面板重定向配置迁移、批量清洗和格式修正。
+
+**注意事项**：批量改写前建议备份原配置，避免错误规则影响线上流量。
+
+<!-- /starswhere-docs-overview -->
+
 这是一个为 [Lucky](https://github.com/gshang2017/lucky) 服务设计的快速 HTTP 重定向规则生成工具。它可以将 Lucky 面板中导出的 `fetch` 指令批量修改为重定向（Redirect）规则，并支持自定义重定向端口。
 
 ## 功能特点
